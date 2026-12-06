@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="tasima_classlib/tasima_classlib.csproj" />
+  <Project Path="toplutasima/toplutasima.csproj" />
+</Solution>
